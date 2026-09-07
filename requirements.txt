@@ -1,0 +1,9 @@
+matplotlib
+numpy
+pandas
+Pillow
+roboflow
+scikit-learn
+torch
+torchvision
+tqdm

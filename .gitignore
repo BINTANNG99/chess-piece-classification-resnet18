@@ -1,0 +1,31 @@
+# Secrets and local environment variables
+.env
+.env.*
+!.env.example
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Downloaded dataset
+Chess-Pieces-1/
+
+# Model checkpoints
+*.pth
+*.pt
+*.ckpt
+
+# IDE and OS metadata
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
